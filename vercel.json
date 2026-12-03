@@ -1,0 +1,24 @@
+{
+  "rewrites": [
+    {
+      "source": "/home-value",
+      "destination": "/home-value.html"
+    },
+    {
+      "source": "/neighborhoods",
+      "destination": "/neighborhoods.html"
+    },
+    {
+      "source": "/guides",
+      "destination": "/guides.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    }
+  ]
+}
